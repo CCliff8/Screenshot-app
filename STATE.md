@@ -1,19 +1,28 @@
 # Project state
-Last updated: 2026-12-30, Claude (built from README, git history and journal, not from past chats)
+Last updated: 2026-12-30, Claude (from the project's chat history, README and git log)
 
 ## What it is
-Snip: screenshot and screen-recording app for macOS 15+ (Swift, ScreenCaptureKit).
+Snip: screenshot and screen-recording app for macOS 15+ (Swift, ScreenCaptureKit), like the Windows Snipping Tool. Public repo.
+
+## How the owner wants to work here
+- Remove Claude from commits: no `Co-Authored-By` lines here.
+- README in plain language, not AI-sounding.
+- After a change: rebuild, install to /Applications (`./install.sh`), push when asked.
 
 ## Decisions (and why)
-- Captures are saved to `~/Pictures/Screenshots/` and copied to the clipboard.
-- Deleting from the gallery moves files to the Trash.
-- Hardened runtime with a self-made signing certificate.
+- Installed in /Applications so Spotlight and Raycast find it.
+- Multi-select by dragging (also starting outside thumbnails) and Cmd-click, instead of a Select button.
+- Shutter sound, with a setting to turn sounds off.
+- A new capture opens directly in the editor.
 
 ## Done and working
-- Area and full-screen capture and recording, pause/resume, editor, gallery with multi-select, settings, recording quality improvements (2026-11-23).
+- Area and full-screen capture and recording with pause/resume, editor, gallery with bulk delete (to Trash), settings, right-click Copy.
+- Higher recording quality (bitrate, H.264 High, sRGB), pushed 2026-11-23.
 
 ## In progress / known problems
+- The recording quality fix was not confirmed with a test clip in chat.
+- `swift build` alone does not update the installed app.
 - No automated tests.
 
 ## Next step
-Not defined by the owner.
+Record a short clip to check quality. Offered and not decided: quality setting or HEVC.
