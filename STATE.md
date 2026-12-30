@@ -5,7 +5,7 @@ Last updated: 2026-12-30, Claude (from the project's chat history, README and gi
 Snip: screenshot and screen-recording app for macOS 15+ (Swift, ScreenCaptureKit), like the Windows Snipping Tool. Public repo.
 
 ## How the owner wants to work here
-- Remove Claude from commits: no `Co-Authored-By` lines here.
+- Claude `Co-Authored-By` lines in commits are fine (decided 2026-12-30).
 - README in plain language, not AI-sounding.
 - After a change: rebuild, install to /Applications (`./install.sh`), push when asked.
 

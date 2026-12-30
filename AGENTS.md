@@ -22,9 +22,6 @@ See `README.md` for details.
 ## Checks
 Run before saying a task is done: `swift build`
 
-## Commits
-No AI attribution or `Co-Authored-By` lines.
-
 ## Safety
 - Never force-push.
 - Never delete anything outside this project.
