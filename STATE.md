@@ -1,5 +1,5 @@
 # Project state
-Last updated: 2026-12-30, Claude (from the project's chat history, README and git log)
+Last updated: 2026-12-31, Claude (checked against the repo: `swift build` passes, main in sync with origin, no uncommitted changes)
 
 ## What it is
 Snip: screenshot and screen-recording app for macOS 15+ (Swift, ScreenCaptureKit), like the Windows Snipping Tool. Public repo.
@@ -21,7 +21,9 @@ Snip: screenshot and screen-recording app for macOS 15+ (Swift, ScreenCaptureKit
 
 ## In progress / known problems
 - The recording quality fix was not confirmed with a test clip in chat.
-- `swift build` alone does not update the installed app.
+- `swift build` alone does not update the installed app; use `./install.sh`.
+- If the project folder moves, delete `.build/arm64-apple-macosx/release` before building (stale module cache path).
+- No `BACKLOG.md` or `specs/` yet.
 - No automated tests.
 
 ## Next step
